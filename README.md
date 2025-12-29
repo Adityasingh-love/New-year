@@ -1,77 +1,28 @@
-# 🎂✨ Happy Birthday Website ✨💻  
-*A Code-Powered Birthday Gesture for Someone Special*  
 
-![Preview](./output.png)  
-*Watch the full magic on [Instagram](https://www.instagram.com/reel/DG_AZoAo7P4/?igsh=bXl0MWFseXg1NG1w)*  
 
----
+<!--
+  <<< Author notes: Step 1 >>>
+  Choose 3-5 steps for your course.
+  The first step is always the hardest, so pick something easy!
+  Link to docs.github.com for further explanations.
+  Encourage users to open new tabs for steps!
+-->
 
-## 🌟 **About This Project**  
-I created this interactive birthday website for my crush to make her day extra special! It features:  
-- 🎨 A beautifully decorated birthday card in the center of the screen.  
-- 🎂 A big animated cake with festive GIFs.  
-- ✨ Calligraphy-style "Happy Birthday" text.  
-- 💌 A message icon that pops open with a heartfelt greeting when clicked.  
+## Step 1: Enable GitHub Pages
 
-The website is fully responsive and designed to make her smile. 😊  
+_Welcome to GitHub Pages and Jekyll :tada:!_
 
----
+The first step is to enable GitHub Pages on this [repository](https://docs.github.com/en/get-started/quickstart/github-glossary#repository). When you enable GitHub Pages on a repository, GitHub takes the content that's on the main branch and publishes a website based on its contents.
 
-## 🚀 **Why I Built This**  
-Because why send a boring text when you can code a whole website, right? 😏  
-This project is my way of combining my coding skills with a heartfelt gesture. Plus, it’s a fun and creative way to celebrate someone special!  
+### :keyboard: Activity: Enable GitHub Pages
 
----
+1. Open a new browser tab, and work on the steps in your second tab while you read the instructions in this tab.
+1. Under your repository name, click **Settings**.
+1. Click **Pages** in the **Code and automation** section.
+1. Ensure "Deploy from a branch" is selected from the **Source** drop-down menu, and then select `main` from the **Branch** drop-down menu.
+1. Click the **Save** button.
+1. Wait about _one minute_ then refresh this page (the one you're following instructions from). [GitHub Actions](https://docs.github.com/en/actions) will automatically update to the next step.
+   > Turning on GitHub Pages creates a deployment of your repository. GitHub Actions may take up to a minute to respond while waiting for the deployment. Future steps will be about 20 seconds; this step is slower.
+   > **Note**: In the **Pages** of **Settings**, the **Visit site** button will appear at the top. Click the button to see your GitHub Pages site.
 
-## 🛠️ **Tech Stack**  
-- **HTML5**: For the structure of the website.  
-- **CSS3**: For styling, animations, and responsiveness.  
-- **JavaScript**: For the interactive pop-up message.  
-- **GIFs**: To add that extra festive vibe.  
 
----
-
-## 🎥 **Instagram Reel**  
-I turned this project into a reel! Check it out here: [https://www.instagram.com/reel/DG_AZoAo7P4/?igsh=bXl0MWFseXg1NG1w]  
-
----
-
-## 🧑‍💻 **How to Use This Project**  
-Want to surprise your crush or someone special? Here’s how you can use this project:  
-
-1. **Clone the Repository**:  
-   ```bash
-   git clone https://github.com/your-username/Happy-Birthday-Website.git
-
-2. **Customize the Content**:  
-   - Replace the text, images, and GIFs with your own.  
-   - Edit the pop-up message in the `script.js` file.  
-
-3. **Host It**:  
-   - Deploy it on GitHub Pages, Netlify, or any hosting platform.  
-   - Share the link with your crush!  
-
----
-
-## 💡 **Inspiration**  
-If you’re a developer with a crush (or just someone who loves creative gestures), this project is for you! Feel free to fork it, customize it, and make someone’s day.  
-
----
-
-## 🙌 **Contributions**  
-Got ideas to make this project even better? Open an issue or submit a pull request! Let’s make this the ultimate birthday surprise.  
-
----
-
-## 📝 **License**  
-This project is open-source and available under the [MIT License](LICENSE).  
-
----
-
-## 💌 **Shoutout**  
-A special thanks to my crush for inspiring this project. ❤️  
-*(And to all the developers out there coding their feelings instead of confessing them. 😂)*  
-
----
-
-Made with ❤️ by [Aoudumber Bade](https://github.com/Aoudumber-Bade)  
